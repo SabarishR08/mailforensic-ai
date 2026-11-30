@@ -1,6 +1,6 @@
 """
-MailForensic AI Test Suite Package.
+MailForensic AI test suite package.
 
-Contains unit and integration tests for email threat analysis, forensic inspection,
-ML pipeline evaluation, and backend API endpoints.
+Provides unit and integration test coverage for forensic header analysis,
+machine learning threat detection models, and backend API endpoints.
 """
