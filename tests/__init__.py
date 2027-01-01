@@ -1,6 +1,5 @@
 """
-MailForensic AI test suite package.
+MailForensic AI test suite.
 
-Provides automated test cases for backend endpoints, forensic analyzers,
-and machine learning threat detection pipelines.
+Provides automated test coverage for forensic analysis, services, and ML pipeline modules.
 """
